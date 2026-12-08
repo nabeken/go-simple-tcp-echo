@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/nabeken/go-simple-tcp-echo/compare/v1.0.2...v1.0.3) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dependency golang to v1.27.5 ([#78](https://github.com/nabeken/go-simple-tcp-echo/issues/78)) ([99441b8](https://github.com/nabeken/go-simple-tcp-echo/commit/99441b861b7c676b668c24fb8d7cfbf4be0be12e))
+
 ## [1.0.2](https://github.com/nabeken/go-simple-tcp-echo/compare/v1.0.1...v1.0.2) (2026-11-18)
 
 
